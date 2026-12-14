@@ -1,0 +1,26 @@
+# Unreal generated / cache folders
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Personal Claude notes
+CLAUDE.local.md
+
+# OS
+Thumbs.db
+.DS_Store
