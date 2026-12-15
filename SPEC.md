@@ -1,6 +1,6 @@
 # SPEC — Milestone 0: Project setup
 
-**Status:** steps 1–4 done; MCP server running and Claude can list actors (step 7 check passes). Remaining: step 5 (Third Person pack), step 6 (L_TestRange + Maps & Modes), step 8 (commit + push).
+**Status:** steps 1–7 done (Third Person pack added via PackFactory + shared packs; L_TestRange + Maps & Modes set; PIE spawns the mannequin; MCP lists actors). Remaining: step 8 (push).
 **Engine:** UE 5.9 (decided 2026-12-13)
 **Goal:** an empty-but-correct C++ project that builds from the command line, opens in the editor, plays in PIE, is under Git + LFS, and that Claude can inspect through Unreal MCP. No gameplay code yet.
 
