@@ -1,11 +1,11 @@
 # SuperheroGame — CLAUDE.md
 
-- Engine: UE 5.9 (Launcher build) at `C:\Program Files\Epic Games\UE_5.9`. C++ project, module `SuperheroGame`.
+- Engine: UE 5.9 (Launcher build) at `C:\Users\offic\Epic Games\UE_5.9`. C++ project, module `SuperheroGame`.
 - Repo root on Charlie's PC: `C:\Dev\SuperheroGame` (not inside OneDrive).
 - Build (editor closed, or Live Coding off):
-  `"C:\Program Files\Epic Games\UE_5.9\Engine\Build\BatchFiles\Build.bat" SuperheroGameEditor Win64 Development -Project="C:\Dev\SuperheroGame\SuperheroGame.uproject" -WaitMutex`
+  `"C:\Users\offic\Epic Games\UE_5.9\Engine\Build\BatchFiles\Build.bat" SuperheroGameEditor Win64 Development -Project="C:\Dev\SuperheroGame\SuperheroGame.uproject" -WaitMutex`
 - Run automation tests:
-  `"C:\Program Files\Epic Games\UE_5.9\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "C:\Dev\SuperheroGame\SuperheroGame.uproject" -ExecCmds="Automation RunTests SuperheroGame; Quit" -unattended -nullrhi`
+  `"C:\Users\offic\Epic Games\UE_5.9\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "C:\Dev\SuperheroGame\SuperheroGame.uproject" -ExecCmds="Automation RunTests SuperheroGame; Quit" -unattended -nullrhi`
 - Full design: `docs/superhero-destruction-handoff.md`. Decisions: `docs/DECISIONS.md`.
 - Current milestone: see `SPEC.md`. Don't start work outside it.
 - Tunables go in Data Assets (`DA_*`), curves or `EditDefaultsOnly` properties, never hard-coded.
